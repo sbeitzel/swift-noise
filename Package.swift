@@ -1,4 +1,4 @@
-// swift-tools-version:5.5
+// swift-tools-version:6.2
 //===----------------------------------------------------------------------===//
 //
 // This source file is part of the swift-libp2p open source project
@@ -17,12 +17,13 @@ import PackageDescription
 
 let package = Package(
     name: "swift-noise",
+    // platform versions to match up with the rest of the LibP2P cohort
     platforms: [
-        // Version support inherited from `swift-crypto` dependency
         .macOS(.v10_15),
-        .iOS(.v13),
-        .watchOS(.v6),
-        .tvOS(.v13),
+        .iOS(.v18),
+        .watchOS(.v26),
+        .tvOS(.v26),
+        .visionOS(.v26)
     ],
     products: [
         // Products define the executables and libraries a package produces, and make them visible to other packages.
